@@ -1,0 +1,14 @@
+C:\Users\jurin\source\repos\ExamPRojectthign\bin\Debug\net8.0\ExamPRojectthign.exe
+C:\Users\jurin\source\repos\ExamPRojectthign\bin\Debug\net8.0\ExamPRojectthign.deps.json
+C:\Users\jurin\source\repos\ExamPRojectthign\bin\Debug\net8.0\ExamPRojectthign.runtimeconfig.json
+C:\Users\jurin\source\repos\ExamPRojectthign\bin\Debug\net8.0\ExamPRojectthign.dll
+C:\Users\jurin\source\repos\ExamPRojectthign\bin\Debug\net8.0\ExamPRojectthign.pdb
+C:\Users\jurin\source\repos\ExamPRojectthign\obj\Debug\net8.0\ExamPRojectthign.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jurin\source\repos\ExamPRojectthign\obj\Debug\net8.0\ExamPRojectthign.AssemblyInfoInputs.cache
+C:\Users\jurin\source\repos\ExamPRojectthign\obj\Debug\net8.0\ExamPRojectthign.AssemblyInfo.cs
+C:\Users\jurin\source\repos\ExamPRojectthign\obj\Debug\net8.0\ExamPRojectthign.csproj.CoreCompileInputs.cache
+C:\Users\jurin\source\repos\ExamPRojectthign\obj\Debug\net8.0\ExamPRojectthign.dll
+C:\Users\jurin\source\repos\ExamPRojectthign\obj\Debug\net8.0\refint\ExamPRojectthign.dll
+C:\Users\jurin\source\repos\ExamPRojectthign\obj\Debug\net8.0\ExamPRojectthign.pdb
+C:\Users\jurin\source\repos\ExamPRojectthign\obj\Debug\net8.0\ExamPRojectthign.genruntimeconfig.cache
+C:\Users\jurin\source\repos\ExamPRojectthign\obj\Debug\net8.0\ref\ExamPRojectthign.dll
